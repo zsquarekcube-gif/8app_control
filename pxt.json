@@ -1,0 +1,43 @@
+{
+    "name": "8.App_Control",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "microphone": "*",
+        "bluetooth": "*",
+        "Acebott": "github:acebottteam/acebott#50bb743723b6e4825118844e41512fdb424090bc",
+        "ACEBit": "github:ACEBOTTteam/AI-VISION#f13a20ccb06ec87c0721656a3c83678d73f09f82"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "main.py"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "stable8.0",
+        "tag": "v8.0.11",
+        "commits": "https://github.com/microsoft/pxt-microbit/commits/91d23a0e4dfc45850e2ed9200777b79db8efff13",
+        "target": "8.0.16",
+        "pxt": "12.0.9",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "pyprj",
+    "yotta": {
+        "config": {
+            "microbit-dal": {
+                "bluetooth": {
+                    "open": 1,
+                    "whitelist": 0,
+                    "security_level": null
+                }
+            }
+        }
+    }
+}
